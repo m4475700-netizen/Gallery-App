@@ -1,0 +1,17 @@
+/* Write your code here. */
+.ThumbnailItemCard {
+  margin-right: 10px;
+}
+.btnStyle {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  outline: none;
+
+  opacity: 0.5;
+}
+
+.fade {
+  opacity: 1;
+}
